@@ -105,11 +105,11 @@
     if (savedCfg.momoPhone) CFG.momo.phone = savedCfg.momoPhone;
   }
 
-  /* ---------- Đồng bộ 262 Sản phẩm giữa Web & Admin ---------- */
-  var CATALOG_VER = '2026-ff-43';
+  /* ---------- Đồng bộ 315 Sản phẩm giữa Web & Admin ---------- */
+  var CATALOG_VER = '2026-ricoh-scan-53';
   function loadCatalog() {
     var base = (window.PUC_PRODUCTS || []).slice();
-    if (localStorage.getItem('puc_catalog_ver') !== CATALOG_VER && base.length >= 250) {
+    if (localStorage.getItem('puc_catalog_ver') !== CATALOG_VER && base.length >= 300) {
       localStorage.setItem('puc_catalog_ver', CATALOG_VER);
       jset('puc_products', base);
       return base;
@@ -128,7 +128,8 @@
     { id: 'may-photocopy', name: 'Máy photocopy', icon: 'fa-files-o', desc: 'Máy photocopy Fujifilm Apeos, Canon, Ricoh, Sharp, Konica Minolta chính hãng CO/CQ đầy đủ.' },
     { id: 'may-in', name: 'Máy in', icon: 'fa-print', desc: 'Máy in Fujifilm ApeosPrint, Canon, HP, Brother, Epson chính hãng cho văn phòng & doanh nghiệp.' },
     { id: 'phan-mem', name: 'Phần mềm Fujifilm', icon: 'fa-cloud', desc: 'Phần mềm quản lý tài liệu, in ấn đám mây OCR, DocuWorks & ApeosWare chính hãng Fujifilm.' },
-    { id: 'may-scan', name: 'Máy scan tài liệu', icon: 'fa-file-image-o', desc: 'Máy quét tài liệu chuyên dụng Canon, Fujitsu, Plustek, Kodak tốc độ cao.' },
+    { id: 'may-scan', name: 'Máy scan tài liệu', icon: 'fa-file-image-o', desc: 'Máy quét tài liệu chuyên dụng Ricoh (fi / SP / ScanSnap iX), Canon, Fujitsu, Plustek tốc độ cao.' },
+    { id: 'vat-tu-scan', name: 'Vật tư máy Scan', icon: 'fa-wrench', desc: 'Lô kéo giấy, lô tách giấy, lô ra giấy, mặt kính & adapter nguồn chính hãng cho máy scan Ricoh.' },
     { id: 'may-huy', name: 'Máy hủy tài liệu', icon: 'fa-scissors', desc: 'Máy hủy tài liệu văn phòng cắt sợi, cắt vụn bảo mật cao.' },
     { id: 'hut-am', name: 'Máy hút ẩm - Lọc khí', icon: 'fa-tint', desc: 'Máy hút ẩm dân dụng & công nghiệp Kosmen, FujiE, Kasami và máy lọc không khí Coway.' },
     { id: 'ma-vach', name: 'Máy quét mã vạch', icon: 'fa-barcode', desc: 'Đầu đọc mã vạch cầm tay có dây và không dây Newland chính hãng.' },
@@ -136,9 +137,11 @@
     { id: 'cho-thue', name: 'Cho thuê máy photocopy', icon: 'fa-handshake-o', desc: 'Dịch vụ cho thuê máy photocopy trọn gói tại Hà Nội, miễn phí mực in và bảo trì 24/7.' }
   ];
   var CATS = jget('puc_categories_v2', null);
-  if (!Array.isArray(CATS) || !CATS.length) {
+  var hasVatTuScanCat = Array.isArray(CATS) && CATS.some(function (c) { return c && c.id === 'vat-tu-scan'; });
+  if (!Array.isArray(CATS) || !CATS.length || !hasVatTuScanCat || localStorage.getItem('puc_cat_ver') !== CATALOG_VER) {
     CATS = DEFAULT_CATS;
     jset('puc_categories_v2', CATS);
+    try { localStorage.setItem('puc_cat_ver', CATALOG_VER); } catch (e) { /* ignore */ }
   }
   function catObj(id) { for (var i = 0; i < CATS.length; i++) if (CATS[i].id === id) return CATS[i]; return null; }
   function catName(id) { var c = catObj(id); return c ? c.name : 'Tất cả sản phẩm'; }
@@ -157,7 +160,7 @@
     if (!src) return ROOT + 'img/site/logo.png';
     if (/^(https?:|data:)/i.test(src)) return src;
     var clean = src.replace(/^(\.\.\/)+/, '');
-    if (/^img\/products\//.test(clean) && clean.indexOf('?') === -1) clean += '?v=20261125c';
+    if (/^img\/products\//.test(clean) && clean.indexOf('?') === -1) clean += '?v=20261202sc';
     return ROOT + clean;
   }
 
@@ -829,9 +832,10 @@
       { t: 'Máy Photocopy Fujifilm & Chính Hãng', icon: 'fa-files-o', cats: ['may-photocopy'] },
       { t: 'Máy In Văn Phòng Fujifilm & Đa Hãng', icon: 'fa-print', cats: ['may-in'] },
       { t: 'Phần Mềm & Giải Pháp Đám Mây Fujifilm', icon: 'fa-cloud', cats: ['phan-mem'] },
-      { t: 'Máy Scan & Máy Hủy Tài Liệu', icon: 'fa-file-image-o', cats: ['may-scan', 'may-huy'] },
+      { t: 'Máy Scan Tài Liệu Ricoh & Chính Hãng', icon: 'fa-file-image-o', cats: ['may-scan'] },
+      { t: 'Vật Tư Máy Scan & Linh Kiện Chính Hãng', icon: 'fa-wrench', cats: ['vat-tu-scan'] },
       { t: 'Máy Hút Ẩm & Lọc Không Khí', icon: 'fa-tint', cats: ['hut-am'] },
-      { t: 'Máy Quét Mã Vạch & Vật Tư Linh Kiện', icon: 'fa-barcode', cats: ['ma-vach', 'vat-tu'] }
+      { t: 'Máy Hủy, Mã Vạch & Vật Tư In', icon: 'fa-barcode', cats: ['may-huy', 'ma-vach', 'vat-tu'] }
     ];
     var host = $('#home-blocks'); if (!host) return;
     host.innerHTML = blocks.map(function (b, i) {
@@ -1081,7 +1085,11 @@
         '</div>' +
       '</div>' +
       '<div class="tabpane" id="t2"><ul class="speclist"><li><b>Đặt hàng trực tuyến:</b> Bấm "Đặt mua ngay", chọn hình thức thanh toán hoặc COD để hoàn tất đơn hàng trực tuyến.</li><li><b>Hotline / Zalo Master Dealer (Mr. Phương):</b> <a href="' + tel('0907586969') + '" style="color:#0B6EC1;font-weight:700">' + CFG.hotline + '</a> · <a href="' + CFG.zalo + '" target="_blank" style="color:#0068FF;font-weight:700">Chat Zalo 0907586969</a></li><li><b>Fanpage:</b> <a href="' + CFG.facebook + '" target="_blank" style="color:#1877F2;font-weight:700">Fanpage PUC</a></li><li><b>Trụ sở:</b> ' + esc(CFG.address) + '</li><li><b>Văn phòng giao dịch:</b> ' + esc(CFG.branchAddress) + '</li></ul></div>' +
-      '<div class="tabpane" id="t3"><p>PUC Office Equipment cung cấp đầy đủ hộp mực, trống (drum), cụm sấy và linh kiện thay thế chính hãng cho ' + esc(p.name) + '. <a href="' + listLink('vat-tu') + '" style="color:#0B6EC1;font-weight:700">Xem danh mục vật tư - linh kiện »</a></p></div>' +
+      '<div class="tabpane" id="t3"><p>' +
+        ((p.category === 'may-scan' || p.category === 'vat-tu-scan')
+          ? 'PUC Office Equipment cung cấp đầy đủ bộ kéo giấy, lô tách giấy (Brake Roller), lô nhặt giấy (Pick Roller), con lăn, mặt kính và nguồn AC Adapter chính hãng cho ' + esc(p.name) + '. <a href="' + listLink('vat-tu-scan') + '" style="color:#0B6EC1;font-weight:700">Xem danh mục vật tư máy Scan »</a>'
+          : 'PUC Office Equipment cung cấp đầy đủ hộp mực, trống (drum), cụm sấy và linh kiện thay thế chính hãng cho ' + esc(p.name) + '. <a href="' + listLink('vat-tu') + '" style="color:#0B6EC1;font-weight:700">Xem danh mục vật tư - linh kiện »</a>') +
+      '</p></div>' +
       '<section class="section" style="margin-top:20px"><div class="sec-head"><h2 class="sec-title">Sản phẩm cùng danh mục</h2></div><div class="sec-body" id="pd-rel"></div></section>';
 
     var rel = pricedFirst(P.filter(function (x) { return x.id !== p.id && x.category === p.category && (!p.brand || x.brand === p.brand); }));

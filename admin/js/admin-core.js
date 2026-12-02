@@ -910,13 +910,14 @@
         }
       } catch (e) { /* ignore */ }
     }
-    // Đồng bộ 262 sản phẩm (kèm danh mục Fujifilm Việt Nam) từ window.PUC_PRODUCTS vào Admin Store
+    // Đồng bộ 315 sản phẩm (gồm Fujifilm & Ricoh Scanner/Vật tư scan) từ window.PUC_PRODUCTS vào Admin Store
     const catalogSource = window.PUC_PRODUCTS;
     let storedProds = [];
     try { storedProds = JSON.parse(localStorage.getItem(STORAGE_KEYS.PRODUCTS)) || []; } catch (e) { storedProds = []; }
-    const needsFFSync = localStorage.getItem('puc_catalog_ver') !== '2026-ff-43';
+    const needsFFSync = localStorage.getItem('puc_catalog_ver') !== '2026-ricoh-scan-53';
     if (catalogSource && Array.isArray(catalogSource) && (storedProds.length < 50 || needsFFSync)) {
-      localStorage.setItem('puc_catalog_ver', '2026-ff-43');
+      localStorage.setItem('puc_catalog_ver', '2026-ricoh-scan-53');
+      localStorage.removeItem('puc_categories_v2');
       const syncedProds = catalogSource.map(p => ({
         id: p.id,
         slug: p.slug,
@@ -1565,7 +1566,8 @@
         { id: 'may-photocopy', name: 'Máy photocopy', icon: 'fa-files-o', desc: 'Máy photocopy Fujifilm Apeos, Canon, Ricoh, Sharp, Konica Minolta chính hãng.' },
         { id: 'may-in', name: 'Máy in', icon: 'fa-print', desc: 'Máy in Fujifilm ApeosPrint, Canon, HP, Brother, Epson chính hãng.' },
         { id: 'phan-mem', name: 'Phần mềm Fujifilm', icon: 'fa-cloud', desc: 'Phần mềm quản lý tài liệu, in ấn đám mây OCR Fujifilm chính hãng.' },
-        { id: 'may-scan', name: 'Máy scan tài liệu', icon: 'fa-file-image-o', desc: 'Máy quét tài liệu chuyên dụng Canon, Fujitsu, Plustek, Kodak tốc độ cao.' },
+        { id: 'may-scan', name: 'Máy scan tài liệu', icon: 'fa-file-image-o', desc: 'Máy quét tài liệu chuyên dụng Ricoh (fi / SP / ScanSnap iX), Canon, Fujitsu, Plustek tốc độ cao.' },
+        { id: 'vat-tu-scan', name: 'Vật tư máy Scan', icon: 'fa-wrench', desc: 'Lô kéo giấy, lô tách giấy, lô ra giấy, mặt kính & adapter nguồn chính hãng máy scan Ricoh.' },
         { id: 'may-huy', name: 'Máy hủy tài liệu', icon: 'fa-scissors', desc: 'Máy hủy tài liệu văn phòng cắt sợi, cắt vụn bảo mật cao.' },
         { id: 'hut-am', name: 'Máy hút ẩm - Lọc khí', icon: 'fa-tint', desc: 'Máy hút ẩm dân dụng & công nghiệp Kosmen, FujiE, Kasami và máy lọc không khí Coway.' },
         { id: 'ma-vach', name: 'Máy quét mã vạch', icon: 'fa-barcode', desc: 'Đầu đọc mã vạch cầm tay có dây và không dây Newland chính hãng.' },
@@ -1573,7 +1575,9 @@
         { id: 'cho-thue', name: 'Cho thuê máy photocopy', icon: 'fa-handshake-o', desc: 'Dịch vụ cho thuê máy photocopy trọn gói tại Hà Nội, miễn phí mực in và bảo trì 24/7.' }
       ];
       try {
-        return JSON.parse(localStorage.getItem('puc_categories_v2')) || defaultCats;
+        const cached = JSON.parse(localStorage.getItem('puc_categories_v2'));
+        if (Array.isArray(cached) && cached.length && cached.some(c => c && c.id === 'vat-tu-scan')) return cached;
+        return defaultCats;
       } catch (e) {
         return defaultCats;
       }

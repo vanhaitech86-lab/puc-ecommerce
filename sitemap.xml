@@ -3,6 +3,9 @@
   <url><loc>https://puc-ecommerce.vercel.app/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/products</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?brand=Fujifilm</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?cat=may-scan</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?cat=vat-tu-scan</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?brand=Ricoh</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/rental-service</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -268,4 +271,57 @@
   <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=QL218</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=QL219</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=QL076</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC001</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC002</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC003</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC004</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC005</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC006</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC007</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC008</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC009</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC010</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC011</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC012</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC013</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC014</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC015</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC016</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC017</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC018</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC019</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC020</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC021</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC022</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC023</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC024</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC025</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC026</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC027</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC028</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC029</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC030</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC031</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC032</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC033</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=SC034</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS001</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS002</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS003</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS004</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS005</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS006</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS007</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS008</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS009</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS010</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS011</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS012</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS013</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS014</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS015</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS016</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS017</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS018</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/product-detail.html?id=VS019</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
