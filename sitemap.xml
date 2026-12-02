@@ -4,7 +4,7 @@
   <url><loc>https://puc-ecommerce.vercel.app/products</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?brand=Fujifilm</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?cat=may-scan</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?cat=vat-tu-scan</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?cat=vat-tu</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/pages/products.html?brand=Ricoh</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/rental-service</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://puc-ecommerce.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>

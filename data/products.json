@@ -12798,7 +12798,7 @@
     "price": 379500,
     "id": "VS001",
     "slug": "lo-ra-giay-exit-roller-asy-ricoh-fi-7460-7480-pa03710-y670",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS001.png",
     "short": [
@@ -12824,7 +12824,7 @@
     "price": 552000,
     "id": "VS002",
     "slug": "con-lan-feed-roller-ricoh-fi-7460-7480-pa03710-y671",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS002.png",
     "short": [
@@ -12850,7 +12850,7 @@
     "price": 839500,
     "id": "VS003",
     "slug": "bo-keo-giay-may-quet-ricoh-sp1120-1125-1130-pa03708-0001",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS003.png",
     "short": [
@@ -12876,7 +12876,7 @@
     "price": 1138500,
     "id": "VS004",
     "slug": "bo-keo-giay-may-quet-ricoh-fi7030-n7100-ix1500-pa03706-0001",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS004.png",
     "short": [
@@ -12902,7 +12902,7 @@
     "price": 552000,
     "id": "VS005",
     "slug": "brake-roller-lo-ham-giay-ricoh-fi-7460-7480-pa03710-0001",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS005.png",
     "short": [
@@ -12928,7 +12928,7 @@
     "price": 552000,
     "id": "VS006",
     "slug": "brake-roller-lo-ham-giay-ricoh-fi-8150-8170-8190-pa03810-0001",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS006.png",
     "short": [
@@ -12954,7 +12954,7 @@
     "price": 552000,
     "id": "VS007",
     "slug": "brake-roller-lo-tach-giay-ricoh-fi-7140-7160-7180-7280-pa03670-0001",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS007.png",
     "short": [
@@ -12980,7 +12980,7 @@
     "price": 460000,
     "id": "VS008",
     "slug": "pick-roller-lo-nhat-giay-ricoh-fi-71xx-72xx-74xx-81xx-pa03670-0002",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS008.png",
     "short": [
@@ -13006,7 +13006,7 @@
     "price": 1518000,
     "id": "VS009",
     "slug": "brake-roller-lo-ham-giay-ricoh-fi-7600-7700-pa03740-k010",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS009.png",
     "short": [
@@ -13032,7 +13032,7 @@
     "price": 2587500,
     "id": "VS010",
     "slug": "pick-roller-set-lo-nhat-giay-ricoh-fi-7600-7700-pa03740-k011",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS010.png",
     "short": [
@@ -13058,7 +13058,7 @@
     "price": 345000,
     "id": "VS011",
     "slug": "con-lan-feed-roller-l5e-ricoh-fi-7140-7280-pa03670-y461",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS011.png",
     "short": [
@@ -13084,7 +13084,7 @@
     "price": 345000,
     "id": "VS012",
     "slug": "con-lan-exit-roller-l5e-ricoh-fi-7140-7280-pa03670-y466",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS012.png",
     "short": [
@@ -13110,7 +13110,7 @@
     "price": 4025000,
     "id": "VS013",
     "slug": "mat-kinh-phia-tren-glass-unit-b-ricoh-fi-7460-7480-pa03710-f912",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS013.png",
     "short": [
@@ -13136,7 +13136,7 @@
     "price": 4197500,
     "id": "VS014",
     "slug": "mat-kinh-phia-duoi-glass-unit-f-ricoh-fi-7460-7480-pa03710-f911",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS014.png",
     "short": [
@@ -13162,7 +13162,7 @@
     "price": 1955000,
     "id": "VS015",
     "slug": "ac-adapter-nguon-may-quet-ricoh-sp-1120n-pa03708-k900",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS015.png",
     "short": [
@@ -13188,7 +13188,7 @@
     "price": 977500,
     "id": "VS016",
     "slug": "ac-adapter-nguon-may-quet-ricoh-fi-8150-8250-pa03810-k960",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS016.png",
     "short": [
@@ -13214,7 +13214,7 @@
     "price": 839500,
     "id": "VS017",
     "slug": "ac-adapter-nguon-may-quet-ricoh-ix1300-pa03805-k962",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS017.png",
     "short": [
@@ -13240,7 +13240,7 @@
     "price": 747500,
     "id": "VS018",
     "slug": "ac-adapter-nguon-may-quet-ricoh-fi-800r-pa03795-k951",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS018.png",
     "short": [
@@ -13266,7 +13266,7 @@
     "price": 920000,
     "id": "VS019",
     "slug": "ac-adapter-nguon-may-quet-ricoh-fi-7460-pa03710-k907",
-    "category": "vat-tu-scan",
+    "category": "vat-tu",
     "brand": "Ricoh",
     "image": "img/products/VS019.png",
     "short": [
